@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Contact Us | ShipXpress Domestic & International Courier Services",
+    "description": "Contact ShipXpress at +1 (437) 595-8197 or submit an online shipping enquiry for domestic Canadian courier and international shipping to India, Dubai, UK, and Nepal."
+  },
+  "banner": {
+    "eyebrow": "Get In Touch",
+    "heading": "Let's Get Your Package Moving!",
+    "description": "Have a shipment to send or need assistance choosing the right courier service? Contact ShipXpress, and our team will help you with your shipping requirements.",
+    "image": "/images/contact-support.jpg",
+    "imageAlt": "ShipXpress customer support coordinator assisting with shipping enquiries"
+  },
+  "supportCard": {
+    "title": "Direct Courier Assistance",
+    "description": "Speak with our team for guidance on packaging, service options, or sending parcels domestically across Canada and internationally to India, Dubai, the United Kingdom, and Nepal.",
+    "image": "/images/contact-support.jpg",
+    "imageAlt": "ShipXpress logistics coordinator ready to help customers"
+  },
+  "serviceOptions": [
+    { "value": "Domestic", "label": "Domestic Courier" },
+    { "value": "International", "label": "International Courier" },
+    { "value": "Express", "label": "Express Delivery" }
+  ],
+  "quickAnswers": {
+    "eyebrow": "Helpful Information",
+    "heading": "Before You Send Your Enquiry",
+    "items": [
+      {
+        "question": "Which destinations does ShipXpress serve?",
+        "answer": "ShipXpress provides domestic courier services across Canada and international courier services to India, Dubai, the United Kingdom, and Nepal."
+      },
+      {
+        "question": "What details should I include in my enquiry?",
+        "answer": "Share your destination city or country, the type of courier service you are considering (Domestic, International, or Express), and a brief overview of what you are shipping."
+      },
+      {
+        "question": "Can I speak with someone directly by phone?",
+        "answer": "Yes. Call us at +1 (437) 595-8197 and our customer-focused team will gladly assist you with your shipment questions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "seo": {
+    "title": "About Us | ShipXpress Domestic & International Courier Services",
+    "description": "Learn about ShipXpress — your trusted courier partner in Canada delivering reliable, secure, and customer-focused shipping to India, Dubai, UK, and Nepal."
+  },
+  "banner": {
+    "eyebrow": "About ShipXpress",
+    "heading": "Delivering Trust, Connecting the World.",
+    "description": "ShipXpress is dedicated to providing reliable, efficient, and affordable domestic and international courier services for individuals and businesses.",
+    "image": "/images/about-courier.jpg",
+    "imageAlt": "ShipXpress courier specialist preparing a package for dispatch"
+  },
+  "story": {
+    "eyebrow": "Who We Are",
+    "heading": "Dependable Courier Solutions Built Around Care and Clarity",
+    "paragraphs": [
+      "At ShipXpress, every parcel represents a personal connection or a business commitment. Whether you are sending important documents across Canada or shipping family gifts and commercial consignments overseas, our focus stays the same: safe handling, straightforward guidance, and dependable delivery.",
+      "Operating with dedicated corridors linking Canada to India, Dubai, the United Kingdom, and Nepal, we simplify cross-border and domestic logistics so senders spend less time worrying about shipping and more time focusing on what matters."
+    ],
+    "image": "/images/service-business.jpg",
+    "imageAlt": "Organized commercial shipping cartons inside a modern logistics facility",
+    "cta": { "label": "Explore Our Services", "href": "/services" }
+  },
+  "pillars": {
+    "eyebrow": "What Guides Us",
+    "heading": "Our Core Courier Principles",
+    "description": "Four foundational pillars shape every domestic and international shipment we coordinate.",
+    "items": [
+      {
+        "title": "Reliable Delivery Solutions",
+        "description": "Structured routing and attentive coordination help ensure parcels move consistently from origin to destination.",
+        "icon": "Truck"
+      },
+      {
+        "title": "Domestic & International Shipping",
+        "description": "Flexible courier coverage across Canada alongside international corridors to India, Dubai, the United Kingdom, and Nepal.",
+        "icon": "Globe"
+      },
+      {
+        "title": "Customer-Focused Support",
+        "description": "Clear, responsive assistance from our team at +1 (437) 595-8197 to answer questions before you ship.",
+        "icon": "Headset"
+      },
+      {
+        "title": "Safe and Secure Handling",
+        "description": "Careful packaging standards and protective parcel handling throughout pickup, transit, and final handoff.",
+        "icon": "ShieldCheck"
+      }
+    ]
+  },
+  "whoWeServe": {
+    "eyebrow": "Who We Serve",
+    "heading": "Tailored Support for Personal & Commercial Senders",
+    "description": "ShipXpress works closely with both everyday families and growing businesses.",
+    "groups": [
+      {
+        "title": "Individuals & Families",
+        "description": "Sending care packages, seasonal gifts, personal belongings, or essential documents across Canada or overseas to India, Dubai, the UK, and Nepal.",
+        "image": "/images/dest-india.jpg",
+        "imageAlt": "International corridor connecting families across borders",
+        "points": [
+          "Guidance on safe packaging and documentation",
+          "Clear support when choosing standard or express options",
+          "Direct assistance by phone or enquiry form"
+        ]
+      },
+      {
+        "title": "Businesses & Commercial Teams",
+        "description": "Supporting small businesses and organizations that require consistent parcel dispatch, sample deliveries, and regular courier coordination.",
+        "image": "/images/service-express.jpg",
+        "imageAlt": "Express parcels sorted for commercial dispatch",
+        "points": [
+          "Flexible support for recurring shipments",
+          "Priority handling options for urgent items",
+          "Dedicated coordination for domestic and global routes"
+        ]
+      }
+    ]
+  },
+  "ctaBanner": {
+    "heading": "Have Questions About Shipping With ShipXpress?",
+    "description": "Speak directly with our team or submit an enquiry for domestic or international courier support.",
+    "primaryCta": { "label": "Contact Us Today", "href": "/contact" },
+    "secondaryCta": { "label": "View Services", "href": "/services" }
+  }
+}

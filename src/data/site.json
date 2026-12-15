@@ -1,0 +1,56 @@
+{
+  "brand": {
+    "name": "ShipXpress",
+    "tagline": "We Ship Worldwide",
+    "businessType": "Domestic & International Courier Services",
+    "phone": "+1 (437) 595-8197",
+    "phoneHref": "tel:+14375958197",
+    "copyright": "Copyright © 2026 ShipXpress. All Rights Reserved.",
+    "destinationsSummary": "Canada • India • Dubai • United Kingdom • Nepal",
+    "logos": {
+      "darkBg": "/logo/shipxpresslogo.png",
+      "transparent": "/logo/shipxpresslogo.png"
+    }
+  },
+  "navLinks": [
+    { "label": "Home", "href": "/" },
+    { "label": "About Us", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Contact Us", "href": "/contact" }
+  ],
+  "headerCta": {
+    "label": "Know Us More",
+    "href": "/about"
+  },
+  "footer": {
+    "description": "Providing reliable, efficient, and customer-focused domestic and international courier services connecting Canada with destinations worldwide.",
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Contact Us", "href": "/contact" }
+    ],
+    "servicesLinks": [
+      { "label": "Domestic Courier", "href": "/services#domestic" },
+      { "label": "International Courier", "href": "/services#international" },
+      { "label": "Express Delivery", "href": "/services#express" },
+      { "label": "Business Shipping", "href": "/services#business" }
+    ],
+    "policies": {
+      "privacy": {
+        "title": "Privacy Policy",
+        "body": [
+          "ShipXpress respects your privacy and handles enquiry details strictly for responding to domestic and international courier requests.",
+          "Information entered in the contact form on this static website is validated in your browser. When you contact us by phone at +1 (437) 595-8197, our team uses your shipment details solely to coordinate courier services."
+        ]
+      },
+      "terms": {
+        "title": "Terms & Conditions",
+        "body": [
+          "ShipXpress provides domestic courier services across Canada and international courier services to destinations including India, Dubai, the United Kingdom, and Nepal.",
+          "All shipments are subject to applicable customs regulations, packaging requirements, and carrier guidelines. Please contact our support team at +1 (437) 595-8197 prior to dispatch for specific item eligibility."
+        ]
+      }
+    }
+  }
+}

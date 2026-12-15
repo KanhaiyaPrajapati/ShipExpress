@@ -1,0 +1,118 @@
+{
+  "seo": {
+    "title": "Services | ShipXpress Domestic & International Courier Services",
+    "description": "Explore ShipXpress courier services: Domestic Courier across Canada, International Courier to India, Dubai, UK & Nepal, Express Delivery, and Business Shipping."
+  },
+  "banner": {
+    "eyebrow": "Our Courier Services",
+    "heading": "Shipping Solutions Designed Around You.",
+    "description": "Whether you need to send personal packages or business shipments, ShipXpress offers flexible courier solutions tailored to your delivery requirements.",
+    "image": "/images/hero-logistics.jpg",
+    "imageAlt": "International air cargo logistics and courier dispatch"
+  },
+  "servicesList": [
+    {
+      "id": "domestic",
+      "badge": "Across Canada",
+      "title": "Domestic Courier Services",
+      "serviceValue": "Domestic",
+      "icon": "PackageCheck",
+      "image": "/images/service-domestic.jpg",
+      "imageAlt": "Courier van loading domestic parcels along a Canadian street",
+      "description": "Reliable parcel delivery across Canada for personal packages, important paperwork, and everyday business dispatches.",
+      "highlights": [
+        "Reliable parcel delivery across Canada",
+        "Safe and convenient shipping solutions",
+        "Careful handling for boxes, documents, and gifts",
+        "Clear coordination from enquiry to delivery"
+      ]
+    },
+    {
+      "id": "international",
+      "badge": "Global Corridors",
+      "title": "International Courier Services",
+      "serviceValue": "International",
+      "icon": "PlaneTakeoff",
+      "image": "/images/dest-dubai.jpg",
+      "imageAlt": "International courier network reaching global skyline hubs",
+      "description": "Ship packages from Canada to confirmed international destinations including India, Dubai, the United Kingdom, and Nepal with attentive support.",
+      "highlights": [
+        "Dedicated shipping to India, Dubai, UK, and Nepal",
+        "Guidance on packaging and shipping documentation",
+        "Convenient worldwide shipping solutions",
+        "Secure handling throughout international transit"
+      ]
+    },
+    {
+      "id": "express",
+      "badge": "Priority Handling",
+      "title": "Express Delivery",
+      "serviceValue": "Express",
+      "icon": "Zap",
+      "image": "/images/service-express.jpg",
+      "imageAlt": "Express parcels moving through a modern sorting hub",
+      "description": "Priority handling for time-sensitive shipments when urgent documents, samples, or critical parcels require streamlined dispatch.",
+      "highlights": [
+        "Priority handling for time-sensitive shipments",
+        "Fast and efficient delivery coordination",
+        "Ideal for urgent documents and priority parcels",
+        "Responsive customer support from our team"
+      ]
+    },
+    {
+      "id": "business",
+      "badge": "Commercial Logistics",
+      "title": "Business & Commercial Shipping",
+      "serviceValue": "International",
+      "icon": "BriefcaseBusiness",
+      "image": "/images/service-business.jpg",
+      "imageAlt": "Stacked commercial shipping cartons in a clean warehouse",
+      "description": "Dependable courier solutions for businesses seeking flexible shipping support for regular domestic and international consignments.",
+      "highlights": [
+        "Courier solutions tailored for businesses",
+        "Flexible shipping support for regular shipments",
+        "Consistent parcel care and organized dispatch",
+        "Single point of contact for shipping enquiries"
+      ]
+    }
+  ],
+  "destinationsStrip": {
+    "eyebrow": "Confirmed Destinations",
+    "heading": "Where We Ship From Canada",
+    "description": "Connecting domestic Canadian senders with key international destinations.",
+    "destinations": [
+      { "name": "Canada", "role": "Domestic Network", "image": "/images/dest-canada.jpg" },
+      { "name": "India", "role": "International", "image": "/images/dest-india.jpg" },
+      { "name": "Dubai", "role": "International", "image": "/images/dest-dubai.jpg" },
+      { "name": "United Kingdom", "role": "International", "image": "/images/dest-uk.jpg" },
+      { "name": "Nepal", "role": "International", "image": "/images/dest-nepal.jpg" }
+    ]
+  },
+  "packagingTips": {
+    "eyebrow": "Shipping Preparation",
+    "heading": "How to Prepare Your Package Safely",
+    "description": "A few simple preparation steps help keep your domestic or international parcel protected during transit.",
+    "tips": [
+      {
+        "step": "01",
+        "title": "Use a Sturdy Box",
+        "description": "Select a strong corrugated carton sized appropriately for your items with minimal empty space."
+      },
+      {
+        "step": "02",
+        "title": "Cushion Fragile Contents",
+        "description": "Wrap individual items in protective padding so nothing shifts or presses against box walls."
+      },
+      {
+        "step": "03",
+        "title": "Seal & Label Clearly",
+        "description": "Reinforce seams with quality packing tape and verify recipient address and phone details."
+      },
+      {
+        "step": "04",
+        "title": "Confirm With Our Team",
+        "description": "Contact ShipXpress before sending international items to review any destination guidelines."
+      }
+    ]
+  }
+}

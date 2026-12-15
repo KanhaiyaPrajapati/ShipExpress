@@ -1,0 +1,221 @@
+{
+  "seo": {
+    "title": "ShipXpress | Domestic & International Courier Services",
+    "description": "ShipXpress provides reliable domestic and international courier services. Ship packages from Canada to destinations including India, Dubai, UK, and Nepal."
+  },
+  "hero": {
+    "eyebrow": "YOUR TRUSTED SHIPPING PARTNER",
+    "headingStart": "We Ship Worldwide,",
+    "headingHighlight": "Safely and Swiftly.",
+    "description": "From local deliveries to international destinations, ShipXpress makes shipping simple, secure, and reliable. We connect businesses and individuals with the world through dependable courier solutions.",
+    "primaryCta": { "label": "Explore Our Services", "href": "/services" },
+    "secondaryCta": { "label": "Contact Us", "href": "/contact" },
+    "highlight": "Domestic & International Courier Services.",
+    "image": "/images/hero-logistics.jpg",
+    "imageAlt": "Cargo aircraft loading express courier parcels at twilight",
+    "floatingBadge": {
+      "title": "Secure Parcel Handling",
+      "subtitle": "Personal & Business Shipments"
+    }
+  },
+  "aboutPreview": {
+    "eyebrow": "About ShipXpress",
+    "heading": "Delivering Trust, Connecting the World.",
+    "description": "ShipXpress is dedicated to providing reliable, efficient, and affordable domestic and international courier services. Our goal is to make shipping convenient for individuals and businesses through dependable delivery solutions and customer-focused service.",
+    "ctaLabel": "Know More",
+    "ctaHref": "/about",
+    "image": "/images/about-courier.jpg",
+    "imageAlt": "ShipXpress courier specialist preparing a package for dispatch",
+    "imageBadgeEyebrow": "ShipXpress Promise",
+    "imageBadgeText": "Careful coordination from pickup to international arrival.",
+    "highlights": [
+      {
+        "title": "Reliable Delivery Solutions",
+        "description": "Consistent, carefully coordinated parcel handling designed to keep every shipment moving smoothly.",
+        "icon": "Truck"
+      },
+      {
+        "title": "Domestic & International Shipping",
+        "description": "Seamless parcel dispatch across Canada and to key international destinations worldwide.",
+        "icon": "Globe"
+      },
+      {
+        "title": "Customer-Focused Support",
+        "description": "Responsive guidance from our team to help you pick the right courier solution with clarity.",
+        "icon": "Headset"
+      },
+      {
+        "title": "Safe and Secure Handling",
+        "description": "Careful packaging standards and attentive handling from pickup or drop-off through arrival.",
+        "icon": "ShieldCheck"
+      }
+    ]
+  },
+  "servicesPreview": {
+    "eyebrow": "Our Courier Services",
+    "heading": "Shipping Solutions Designed Around You.",
+    "description": "Whether you need to send personal packages or business shipments, ShipXpress offers flexible courier solutions to meet your delivery requirements.",
+    "viewAllLabel": "View All Service Details",
+    "viewAllHref": "/services",
+    "cards": [
+      {
+        "id": "domestic",
+        "title": "Domestic Courier Services",
+        "serviceValue": "Domestic",
+        "icon": "PackageCheck",
+        "href": "/services#domestic",
+        "points": [
+          "Reliable parcel delivery across Canada.",
+          "Safe and convenient shipping solutions."
+        ],
+        "summary": "Reliable parcel delivery across Canada with safe and convenient shipping solutions for everyday personal and business needs."
+      },
+      {
+        "id": "international",
+        "title": "International Courier Services",
+        "serviceValue": "International",
+        "icon": "PlaneTakeoff",
+        "href": "/services#international",
+        "points": [
+          "Ship packages to international destinations.",
+          "Convenient worldwide shipping solutions."
+        ],
+        "summary": "Ship packages to international destinations including India, Dubai, the United Kingdom, and Nepal with convenient worldwide solutions."
+      },
+      {
+        "id": "express",
+        "title": "Express Delivery",
+        "serviceValue": "Express",
+        "icon": "Zap",
+        "href": "/services#express",
+        "points": [
+          "Priority handling for time-sensitive shipments.",
+          "Fast and efficient delivery solutions."
+        ],
+        "summary": "Priority handling for time-sensitive shipments when your urgent documents or parcels require fast, efficient coordination."
+      },
+      {
+        "id": "business",
+        "title": "Business & Commercial Shipping",
+        "serviceValue": "International",
+        "icon": "BriefcaseBusiness",
+        "href": "/services#business",
+        "points": [
+          "Courier solutions for businesses.",
+          "Flexible shipping support for regular shipments."
+        ],
+        "summary": "Tailored courier solutions for businesses with flexible shipping support for recurring and commercial consignments."
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "eyebrow": "The ShipXpress Advantage",
+    "heading": "Why Customers Choose ShipXpress.",
+    "description": "Built on dependable logistics coordination, transparent communication, and attentive care for every parcel.",
+    "features": [
+      {
+        "title": "Worldwide Shipping",
+        "description": "Connect with loved ones and business partners across Canada and key international destinations.",
+        "icon": "Globe2"
+      },
+      {
+        "title": "Reliable Delivery",
+        "description": "Structured routing and diligent coordination to help every shipment move smoothly from origin to destination.",
+        "icon": "CheckCircle2"
+      },
+      {
+        "title": "Secure Package Handling",
+        "description": "Careful handling protocols designed to keep personal parcels, documents, and commercial packages protected.",
+        "icon": "Lock"
+      },
+      {
+        "title": "Affordable Shipping Solutions",
+        "description": "Practical, cost-conscious courier options tailored to fit individual senders and growing businesses alike.",
+        "icon": "BadgeDollarSign"
+      },
+      {
+        "title": "Customer Support",
+        "description": "Friendly, accessible assistance at every step so you always know how to prepare and dispatch your parcel.",
+        "icon": "PhoneCall"
+      },
+      {
+        "title": "Convenient Shipping Process",
+        "description": "Simple, step-by-step coordination from your initial enquiry to final parcel handoff.",
+        "icon": "ClipboardCheck"
+      }
+    ]
+  },
+  "destinations": {
+    "eyebrow": "Global Reach",
+    "heading": "Connecting You to Destinations Worldwide.",
+    "description": "Dependable domestic coverage across Canada and dedicated international courier corridors to major destinations.",
+    "items": [
+      {
+        "name": "Canada",
+        "label": "Domestic & Origin Hub",
+        "image": "/images/dest-canada.jpg",
+        "alt": "Toronto skyline in Canada at twilight"
+      },
+      {
+        "name": "India",
+        "label": "International Corridor",
+        "image": "/images/dest-india.jpg",
+        "alt": "Mumbai coastal skyline in India at sunset"
+      },
+      {
+        "name": "Dubai",
+        "label": "International Corridor",
+        "image": "/images/dest-dubai.jpg",
+        "alt": "Dubai skyline and Burj Khalifa at dusk"
+      },
+      {
+        "name": "United Kingdom",
+        "label": "International Corridor",
+        "image": "/images/dest-uk.jpg",
+        "alt": "Tower Bridge and London skyline at evening twilight"
+      },
+      {
+        "name": "Nepal",
+        "label": "International Corridor",
+        "image": "/images/dest-nepal.jpg",
+        "alt": "Kathmandu valley and Himalayan peaks in Nepal at sunrise"
+      }
+    ],
+    "processBadge": "How It Works",
+    "processHeading": "Simple Four-Step Shipping Process",
+    "processSubheading": "Sending a domestic or international package with ShipXpress is straightforward from start to finish.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Contact Us",
+        "description": "Share your shipment requirements.",
+        "icon": "MessageSquareText"
+      },
+      {
+        "step": "02",
+        "title": "Prepare Your Package",
+        "description": "Pack your shipment securely.",
+        "icon": "Package"
+      },
+      {
+        "step": "03",
+        "title": "Ship Your Package",
+        "description": "Choose a suitable shipping solution.",
+        "icon": "Send"
+      },
+      {
+        "step": "04",
+        "title": "Delivery to Destination",
+        "description": "Your shipment reaches its destination.",
+        "icon": "MapPinCheck"
+      }
+    ]
+  },
+  "ctaBanner": {
+    "eyebrow": "Ready to Ship?",
+    "heading": "Need Assistance With Your Next Domestic or International Parcel?",
+    "description": "Talk with our courier team to choose the right shipping option or send us an enquiry online.",
+    "primaryCta": { "label": "Contact Our Team", "href": "/contact" },
+    "secondaryCta": { "label": "Explore Services", "href": "/services" }
+  }
+}
