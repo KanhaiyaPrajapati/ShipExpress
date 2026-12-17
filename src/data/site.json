@@ -16,7 +16,7 @@
     { "label": "Home", "href": "/" },
     { "label": "About Us", "href": "/about" },
     { "label": "Services", "href": "/services" },
-    { "label": "Rate", "href": "/rate" },
+    { "label": "Rates", "href": "/rate" },
     { "label": "Contact Us", "href": "/contact" }
   ],
   "headerCta": {
